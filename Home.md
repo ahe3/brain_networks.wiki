@@ -17,6 +17,7 @@
 Amy He
 
 Email: amyhe10x16@gmail.com 
+Linkedin: https://www.linkedin.com/in/amy-he-3a7707b0/
 
 ## Acknowledgements 
 Battle Lab @ The Johns Hopkins University
