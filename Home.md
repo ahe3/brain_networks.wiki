@@ -1,7 +1,7 @@
 ## Project Goal
 [Description here]
 
-## Click here for a slideshow of results: [Brain Project Slides](https://docs.google.com/presentation/d/12SfiKPbncxRbgbWuex6_j0f94FdiHBOuDRkRr7gaiUE/edit#slide=id.g5128a997e5_0_295)
+## Click here for a slideshow of results: [Brain Project Slides](https://docs.google.com/presentation/d/12SfiKPbncxRbgbWuex6_j0f94FdiHBOuDRkRr7gaiUE/edit?usp=sharing)
 
 ## Wiki Pages
 ### 1. Analysis on Modules & Their Influential Genes
