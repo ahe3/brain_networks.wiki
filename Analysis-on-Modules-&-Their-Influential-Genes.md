@@ -14,7 +14,7 @@
 **Module Sizes Per Brain Tissue**
 
 ![Module Sizes Per Tissue](https://github.com/ahe3/brain_networks/blob/master/results/module_size.png)
-* Most module contain < 1000 genes
+* Most modules contain < 1000 genes
 * Tissues with relatively fewer number of modules have 1-2 big modules
 
 ***
@@ -38,6 +38,7 @@
 ![Cluster Agreement within Brain Tissues](https://github.com/ahe3/brain_networks/blob/master/results/tissue_cluster_agreement.jpg)
 * Used `comparing.Partitions` in package `clusterSim` to see module similarities between brain tissues
 * Clear clusters of tissues, but even after literature review, it will be require more opinions about the suggested brain interactions 
+
 ## Selection of Influential Genes 
 **Selected Hub Genes’ Average Correlations with Other Genes in Same Module**
 ![Selected Hub Genes’ Average Correlations with other genes in same module](https://github.com/ahe3/brain_networks/blob/master/results/cent_corrs.png)
