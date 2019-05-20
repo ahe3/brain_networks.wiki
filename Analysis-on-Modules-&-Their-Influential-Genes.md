@@ -11,7 +11,7 @@
 **Number of Modules Per Brain Tissue**
 ![Number of Modules Per Brain Tissue](https://github.com/ahe3/brain_networks/blob/master/results/module_count.png)
 
-**Module Sizes Per Tissue**
+**Module Sizes Per Brain Tissue**
 
 ![Module Sizes Per Tissue](https://github.com/ahe3/brain_networks/blob/master/results/module_size.png)
 * Most module contain < 1000 genes
