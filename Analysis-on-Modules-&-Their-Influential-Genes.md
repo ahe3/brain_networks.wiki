@@ -14,7 +14,7 @@
 **Module Sizes Per Tissue**
 
 ![Module Sizes Per Tissue](https://github.com/ahe3/brain_networks/blob/master/results/module_size.png)
-* Most module sizes were relatively small
+* Most module contain < 1000 genes
 * Tissues with relatively fewer number of modules have 1-2 big modules
 
 ***
