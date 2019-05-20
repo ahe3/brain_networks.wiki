@@ -20,7 +20,8 @@
 * Normalized expression files: `brain_networks/wgcna/modules_subsetted_normalized`
 
 ## Cluster Agreement between V6 and V8
-
+**V6 and V8 Gene Module Sizes**
+![V6 and V8 Gene Module Sizes](https://github.com/ahe3/brain_networks/blob/master/results/v6_v8_modulesize.pdf)
 
 ## Cluster Agreement among Brain Tissues
 
