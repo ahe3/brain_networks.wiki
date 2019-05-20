@@ -2,7 +2,8 @@
 **Expression Files:** `brain_networks/wgcna/filtered_expression_by_tissue`
 * Input to Chris' WGCNA pipeline 
 * V8 expression in 9 brain tissues filtered to only protein-coding and lincRNA genes
-* The following tissues were not included due to the following reasons (...)
+* Corrected expression data through Chris' multi-stage process by accounting for PCs and covariates
+* The following tissues were not included:
 ***
 **Gene Module Files:** `brain_networks/wgcna/modules`
 * Output of WGCNA that indicates the modules each gene belongs to 
