@@ -23,6 +23,8 @@
 **V6 and V8 Gene Module Sizes**
 ![V6 and V8 Gene Module Sizes](https://github.com/ahe3/brain_networks/blob/master/results/v6_v8_modulesize.JPG)
 
+***
+
 **V6 and V8 Crand Indexes**
 
 ![V6 and V8 Crand Indexes](https://github.com/ahe3/brain_networks/blob/master/results/v6_v8_crandindex.JPG)
@@ -30,6 +32,9 @@
 
 ## Cluster Agreement among Brain Tissues
 
+![Cluster Agreement within Brain Tissues](https://github.com/ahe3/brain_networks/blob/master/results/tissue_cluster_agreement.jpg)
+* Used `comparing.Partitions` in package `clusterSim` to see module similarities between brain tissues
+* Clear clusters of tissues, but even after literature review, it will be require more opinions about the suggested brain interactions 
 ## Selection of Influential Genes 
 **Selected Hub Genes’ Average Correlations with Other Genes in Same Module**
 ![Selected Hub Genes’ Average Correlations with other genes in same module](https://github.com/ahe3/brain_networks/blob/master/results/cent_corrs.png)
