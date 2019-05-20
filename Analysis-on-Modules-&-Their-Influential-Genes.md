@@ -1,12 +1,26 @@
 ## Construction of Gene Modules
+**Expression Files:** `brain_networks/wgcna/filtered_expression_by_tissue`
+* Input to Chris'WGCNA pipeline 
+* Protein-coding and lincRNA V8 gene expression in 9 brain tissues 
+* The following tissues were not included due to the following reasons (...)
+***
+**Gene Module Files:** `brain_networks/wgcna/modules`
+* Output of WGCNA that indicates the modules each gene belongs to 
+* Module 0 indicates gene is not clustered into a module
 
-## Cluster Agreement between V6 and V8
 **Number of Modules Per Brain Tissue**
 ![Number of Modules Per Brain Tissue](https://github.com/ahe3/brain_networks/blob/master/results/module_count.png)
 
 **Module Sizes Per Tissue**
 
 ![Module Sizes Per Tissue](https://github.com/ahe3/brain_networks/blob/master/results/module_size.png)
+***
+**Expression Files Subsetted by Modules:** `brain_networks/wgcna/modules_subsetted`
+* Expression was quantile-normalized
+* Normalized expression files: `brain_networks/wgcna/modules_subsetted_normalized`
+
+## Cluster Agreement between V6 and V8
+
 
 ## Cluster Agreement among Brain Tissues
 
