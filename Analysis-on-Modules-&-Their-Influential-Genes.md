@@ -1,6 +1,6 @@
 ## Construction of Gene Modules
 **Expression Files:** `brain_networks/wgcna/filtered_expression_by_tissue`
-* Input to Chris'WGCNA pipeline 
+* Input to Chris' WGCNA pipeline 
 * Protein-coding and lincRNA V8 gene expression in 9 brain tissues 
 * The following tissues were not included due to the following reasons (...)
 ***
