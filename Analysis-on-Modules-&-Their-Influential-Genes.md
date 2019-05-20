@@ -14,7 +14,8 @@
 **Module Sizes Per Tissue**
 
 ![Module Sizes Per Tissue](https://github.com/ahe3/brain_networks/blob/master/results/module_size.png)
-* Most module sizes were relatively small with usually one big module per tissue
+* Most module sizes were relatively small
+* Tissues with relatively fewer number of modules have 1-2 big modules
 
 ***
 **Expression Files Subsetted by Modules:** `brain_networks/wgcna/modules_subsetted`
