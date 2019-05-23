@@ -13,7 +13,7 @@ Run `/matrix-eqtl/preprocess_snp.sh` to submit batch jobs
   * _Ex._ `SNP.chr10.txt` contains SNPs in chromosome 10 that are within 100000 bases of TSS sites of influential genes and are > 0.05 MAF
 
 ## Add Covariates Files
-* Add covariate matrixes to `/matrix-eqtl/data/BRN*/Covariates.txt`
+* Add covariate matrices to `/matrix-eqtl/data/BRN*/Covariates.txt`
 * Samples have to match SNP and expression matrices as well
 
 ## Run Matrix-eQTL
