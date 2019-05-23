@@ -1,15 +1,15 @@
 ## Preprocess Gene Expression Files 
 Run `/matrix-eqtl/preprocess_expr.sh`
-* Filter samples gene expression data to be left with the samples listed in `wgcna/samples`(why?)
-* Quantile normalize gene expression data
-* Separate genes of each chromosome onto a separate expression matrix file: 
+* Filters samples gene expression data to be left with the samples listed in `wgcna/samples`(why?)
+* Quantile normalizes gene expression data
+* Separates genes of each chromosome onto a separate expression matrix file: 
   * _Ex._ `GE.chr8.txt` contains genes not in chromosome 8 which will be tested with SNPs in chromosome 8 for trans-relationships
 
 ## Preprocess SNP Files
 Run `/matrix-eqtl/preprocess_snp.sh` to submit batch jobs
-* Determine the TSS of all influential genes
-* List the SNPs that are within 100000 bases of TSS sites and > 0.05 MAF
-* Subset SNP matrix files by chromosome and with samples that match expression matrices:
+* Determines the TSS of all influential genes
+* Lists the SNPs that are within 100000 bases of TSS sites and > 0.05 MAF
+* Subsets SNP matrix files by chromosome and with samples that match expression matrices:
   * _Ex._ `SNP.chr10.txt` contains SNPs in chromosome 10 that are within 100000 bases of TSS sites of influential genes and are > 0.05 MAF
 
 ## Add Covariates Files
@@ -18,6 +18,7 @@ Run `/matrix-eqtl/preprocess_snp.sh` to submit batch jobs
 
 ## Run Matrix-eQTL
 Run `/matrix-eqtl/matrix_job.sh` to submit batch jobs
+* Submits an matrix-eqtl job per chromosome due to the big size of trans results
 
 ## Filter Results
 
