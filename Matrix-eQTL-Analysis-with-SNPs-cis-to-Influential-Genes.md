@@ -1,4 +1,4 @@
-## Preprocess Gene Expression Files
+## Preprocess Gene Expression Files: `/matrix-eqtl/preprocess_expr.sh`
 * Filter samples out of gene expression data (why?)
 * Quantile normalize gene expression data
 * Separate genes of each chromosome onto a separate file
