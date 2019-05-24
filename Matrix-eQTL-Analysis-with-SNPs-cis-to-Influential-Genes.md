@@ -1,6 +1,6 @@
 ## Preprocess Gene Expression Files 
 Run `/matrix-eqtl/preprocess_expr.sh`
-* Filters samples gene expression data to be left with the samples listed in `wgcna/samples`(why?)
+* Filters samples gene expression data to be left with the samples listed in `wgcna/samples` 
 * Quantile normalizes gene expression data
 * Separates genes of each chromosome onto a separate expression matrix file: 
   * _Ex._ `GE.chr8.txt` contains genes not in chromosome 8 which will be tested with SNPs in chromosome 8 for trans-relationships
