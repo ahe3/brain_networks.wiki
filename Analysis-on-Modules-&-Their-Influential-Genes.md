@@ -64,10 +64,10 @@
 ![Hub & Communicator Genes Overlap](https://github.com/ahe3/brain_networks/blob/master/results/cent_comm_overlap.png)
 
 **Central Genes across Chromosomes**
-![Central Genes across Chromosomes](https://github.com/ahe3/brain_networks/blob/master/results/cent_chr%_count.png)
+![Central Genes across Chromosomes](https://github.com/ahe3/brain_networks/blob/master/results/cent_chr%25_count.png)
 * Hub genes relatively evenly distributed across chromosomes
 
 **Communicator Genes across Chromosomes**
-![Communicator Genes across Chromosomes](https://github.com/ahe3/brain_networks/blob/master/results/comm_chr%_count.png)
+![Communicator Genes across Chromosomes](https://github.com/ahe3/brain_networks/blob/master/results/comm_chr%25_count.png)
 * Communicator genes relatively evenly distributed across chromosomes
 
