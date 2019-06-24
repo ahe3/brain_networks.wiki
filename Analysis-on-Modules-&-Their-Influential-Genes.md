@@ -42,16 +42,16 @@
 
 ## Selection of Influential Genes 
 **Selected Hub Genes’ Average Correlations with Other Genes in Same Module**: `brain_networks/influential_genes/cent`
-* Calculated the Pearson correlation of a gene's expression to every other gene's expression in the same module
-* Filtered to the genes with the top 1% correlation of each module, because top 1% across all modules represents only 2-3 modules in a brain tissue 
-
 ![Selected Hub Genes’ Average Correlations with other genes in same module](https://github.com/ahe3/brain_networks/blob/master/results/cent_corrs.png)
 
+* Calculated the average Pearson correlation of a gene's expression to all other genes' expression in the same module
+* Filtered to the genes with the top 1% correlation of each module, because top 1% across all modules represents only 2-3 modules in a brain tissue 
+
 **Selected Communicator Genes’ Correlation to Another Module’s PC** `brain_networks/influential_genes/comm`
+![Selected Communicator Genes’ Correlation to another module’s PC](https://github.com/ahe3/brain_networks/blob/master/results/comm_corrs.png)
+
 * Calculated the Pearson correlation of a gene's expression to every other module's PC
 * Filtered to the genes with the top 1% correlation across all modules in a brain tissue
-
-![Selected Communicator Genes’ Correlation to another module’s PC](https://github.com/ahe3/brain_networks/blob/master/results/comm_corrs.png)
 
 **Percentage of Communicator Genes Per Module**
 ![Percentage of Communicator Genes Per Module](https://github.com/ahe3/brain_networks/blob/master/results/comm_mod%25_bp.png)
