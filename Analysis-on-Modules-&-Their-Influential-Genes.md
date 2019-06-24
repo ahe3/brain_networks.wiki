@@ -72,7 +72,7 @@
 * Communicator genes relatively evenly distributed across chromosomes
 
 **Enrichment Analysis on Influential Genes**
-* Results on Canonical Pathways: Enriched for gene-related pathways (see `brain_networks/results/All.cent.comm.enrich.xls`)
+* Results on Canonical Pathways: Enriched for brain-related pathways (see `brain_networks/results/All.cent.comm.enrich.xls`)
 
 * Results on Biological Function: Enriched for protein kinases 
 ![Results on Biological Function](https://github.com/ahe3/brain_networks/blob/master/results/bio_function_enrich.JPG)
