@@ -1,5 +1,5 @@
 ## Project Goal
-To leverage co-expression networks to identify functional regular variants in human brain & impact in diseases
+To leverage co-expression networks to identify functional regular variants in human brain and impact in diseases
 
 ## Click here for a slideshow of results: [Brain Project Slides](https://docs.google.com/presentation/d/12SfiKPbncxRbgbWuex6_j0f94FdiHBOuDRkRr7gaiUE/edit?usp=sharing)
 
