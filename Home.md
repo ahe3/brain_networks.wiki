@@ -1,5 +1,5 @@
 ## Project Goal
-[Description here]
+To leverage co-expression networks to identify functional regular variants in human brain & impact in diseases
 
 ## Click here for a slideshow of results: [Brain Project Slides](https://docs.google.com/presentation/d/12SfiKPbncxRbgbWuex6_j0f94FdiHBOuDRkRr7gaiUE/edit?usp=sharing)
 
@@ -20,7 +20,6 @@
 ## Contact
 Amy Z. He
 + Email: amyhe10x16@gmail.com 
-+ Linkedin: https://www.linkedin.com/in/amy-he-3a7707b0/
 
 ## Acknowledgements 
 Battle Lab @ The Johns Hopkins University
