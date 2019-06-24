@@ -71,3 +71,16 @@
 ![Communicator Genes across Chromosomes](https://github.com/ahe3/brain_networks/blob/master/results/comm_chr%25_count.png)
 * Communicator genes relatively evenly distributed across chromosomes
 
+**Enrichment Analysis on Influential Genes**
+* Results on Canonical Pathways: Enriched for gene-related pathways (see `brain_networks/results/All.cent.comm.enrich.xls`)
+
+* Results on Biological Function: Enriched for protein kinases 
+![Results on Biological Function](https://github.com/ahe3/brain_networks/blob/master/results/bio_function_enrich.JPG)
+
+![Median TPM Expression for Influential Genes Enriched for Protein Kinases across all Human Tissues] (https://github.com/ahe3/brain_networks/blob/master/results/cent-tpm-heatmap.png)
+* Influential genes selected for the brain that serve as protein kinases have brain-specific expression, where brain tissues are the 7th to the 19th column on heatmap
+* Specifically, cortex and cerebellar hemisphere have high expression, most likely due to their broad functions compared to other more specific brain tissues. 10th/11th column on heatmap is cerebellum and 12th/13th column are cortex. 
+* _Note:_ One pair of frontal cortex and cerebellar hemisphere were frozen and sampled afterwards, similar to other brain regions. Another pair of cerebellum and cortex were sampled at same time as non-brain regions.
+* Data grid of all influential genes with normalized TPM across all tissues with columns z[6] to z[18] as brain tissues`https://github.com/ahe3/brain_networks/blob/master/results/cent-comm-tpm-heatmap%20Grid.csv`
+
+
