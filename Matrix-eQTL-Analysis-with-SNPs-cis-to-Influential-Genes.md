@@ -6,9 +6,10 @@ Run `/matrix-eqtl/preprocess_expr.sh`
   * _Ex._ `GE.chr8.txt` contains genes not in chromosome 8 which will be tested with SNPs in chromosome 8 for trans-relationships
 
 ## Preprocess SNP Files
+* Determine the TSS of all influential genes
+* List the SNPs that are within 100000 bases of TSS sites and > 0.05 MAF and save it into `/matrix-eqtl/data/BRN*/all_snps.txt`
+
 Run `/matrix-eqtl/preprocess_snp.sh` to submit batch jobs
-* Determines the TSS of all influential genes
-* Lists the SNPs that are within 100000 bases of TSS sites and > 0.05 MAF
 * Subsets SNP matrix files by chromosome and with samples that match expression matrices:
   * _Ex._ `SNP.chr10.txt` contains SNPs in chromosome 10 that are within 100000 bases of TSS sites of influential genes and are > 0.05 MAF
 
