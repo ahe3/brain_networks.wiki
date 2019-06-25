@@ -29,3 +29,7 @@ Run `/matrix-eqtl/matrix_job.sh` to submit batch jobs
 * Results with GTEX gene expression files: 
 
 ## Enrichment Analysis 
+* Run `matrix-eqtl/enrichment/find_top50_target.R` to select the top 50 target genes associated with a certain hub/communicator gene in eqtl hits (_Note_: have to modify the tissue and gene on the script to run)
+* Enrichment gene sets: `matrix-eqtl/enrichment/data`
+* Canonical Pathway Enrichment results: `matrix-eqtl/enrichment/pathway_results`
+* Biological Function Enrichment results: `matrix-eqtl/enrichment/genetype_results`
