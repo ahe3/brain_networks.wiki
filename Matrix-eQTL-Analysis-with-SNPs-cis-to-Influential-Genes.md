@@ -20,7 +20,10 @@ Run `/matrix-eqtl/preprocess_snp.sh` to submit batch jobs
 ## Run Matrix-eQTL
 Run `/matrix-eqtl/matrix_job.sh` to submit batch jobs
 * Submits an matrix-eqtl job per chromosome due to the big size of trans results
+* Outputs all trans pairs with no filter to `/matrix-eqtl/data/BRN*/chr*.trans.txt`
 
 ## Filter Results
+* Run `matrix-eqtl/hits/filter_results_job.sh` to submit batch jobs of filtering gene-snp pairs to the following criteria: the target gene's moduel is same as a) SNP's cis-central gene module OR b) the module that SNP's cis-communicator gene has a correlation with
+* Run `matrix-eqtl/hits/filter_fdr_job.sh` to submit batch jobs of calculating FDR and filtering for hits with <= 0.1 FDR
 
 ## Enrichment Analysis 
