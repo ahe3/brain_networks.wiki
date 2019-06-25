@@ -12,7 +12,10 @@ To leverage co-expression networks to identify functional regular variants in hu
 * Analyze patterns in selected influential genes 
 
 ### 2. Matrix-eQTL Analysis with SNPs cis to Influential Genes
-[Description here]
+* Preprocess gene expression, SNP, covariate files
+* Run Matrix-eQTL
+* Filter results for a list of hits with <= 0.1 FDR
+* Perform enrichment analysis on hits
 
 ### 3. Building Sparse Networks with Gene Module Data
 [Description here]
