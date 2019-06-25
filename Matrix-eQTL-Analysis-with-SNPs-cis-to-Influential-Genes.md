@@ -25,5 +25,7 @@ Run `/matrix-eqtl/matrix_job.sh` to submit batch jobs
 ## Filter Results
 * Run `matrix-eqtl/hits/filter_results_job.sh` to submit batch jobs of filtering gene-snp pairs to the following criteria: the target gene's module is same as a) SNP's cis-central gene module OR b) the module that SNP's cis-communicator gene has a correlation with
 * Run `matrix-eqtl/hits/filter_fdr_job.sh` to submit batch jobs of calculating FDR and filtering for hits with <= 0.1 FDR
+* Results with Chris' gene expression files: `/matrix-eqtl/hits/allcov_final_cent_trans_fdr0.1.txt` and  `/matrix-eqtl/hits/allcov_final_comm_trans_fdr0.1.txt`
+* Results with GTEX gene expression files: 
 
 ## Enrichment Analysis 
