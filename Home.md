@@ -18,7 +18,8 @@ To leverage co-expression networks to identify functional regular variants in hu
 * Perform enrichment analysis on hits
 
 ### 3. Building Sparse Networks with Gene Module Data
-[Description here]
+* Build Lasso Networks with QUIC at Various Lambdas
+* Build StARS and StARS+gcd Networks at Various Lambdas
 
 ## Contact
 Amy Z. He
